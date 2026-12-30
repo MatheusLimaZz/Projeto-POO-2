@@ -1,0 +1,7 @@
+*.class
+out/
+bin/
+disciplinas/
+resultados/
+.vscode/
+.idea/
